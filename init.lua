@@ -8,6 +8,7 @@ require("config.keymaps.lsp")
 -- Load plugins 
 require("plugs.theme")
 require("plugs.vimtex")
+require("plugs.filesystem")
 
 -- Load language configurations
 require("langs.cpp")
